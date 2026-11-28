@@ -504,6 +504,8 @@ MonoBehaviour:
   _jumpForce: 20
   _wingObject: {fileID: 0}
   _wingSpriteRenderer: {fileID: 0}
+  _armObject: {fileID: 0}
+  _armSpriteRenderer: {fileID: 0}
   _dashDistance: 20
   _dashCooldown: 0
   _dashAirTimeSet: 1
@@ -3421,6 +3423,8 @@ MonoBehaviour:
   _jumpForce: 25
   _wingObject: {fileID: 4035188490227504337}
   _wingSpriteRenderer: {fileID: 1568666388392834168}
+  _armObject: {fileID: 1846229567}
+  _armSpriteRenderer: {fileID: 1846229569}
   _dashDistance: 30
   _dashCooldown: 0
   _dashAirTimeSet: 0.25

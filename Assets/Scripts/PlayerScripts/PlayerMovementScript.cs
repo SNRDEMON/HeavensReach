@@ -37,6 +37,9 @@ public class PlayerMovementScript : MonoBehaviour
     private SpriteRenderer _playerSpriteRenderer;
     [SerializeField] private GameObject _wingObject;
     [SerializeField] private SpriteRenderer _wingSpriteRenderer;
+
+    [SerializeField] private GameObject _armObject;
+    [SerializeField] private SpriteRenderer _armSpriteRenderer;
     //probably a better way to do this with like a for loop or coroutine but idk I'm lazy
     //yeah rereading this half this shit needs to be on coroutines instead of if statements I just didn't want to impliment them
     private float _jumpCooldown = 0f;
@@ -498,6 +501,9 @@ public class PlayerMovementScript : MonoBehaviour
                 _playerSpriteRenderer.flipX = false;
                 _wingSpriteRenderer.flipX = false;
 
+                _armSpriteRenderer.flipX = false;
+                _armObject.transform.localPosition = new Vector3(-0.075f, 0.327f, 0);
+
                 _wingObject.transform.localPosition = new Vector3(-0.868f, 0, 0);
 
             }
@@ -506,6 +512,9 @@ public class PlayerMovementScript : MonoBehaviour
             {
                 _playerSpriteRenderer.flipX = true;
                 _wingSpriteRenderer.flipX = true;
+
+                _armSpriteRenderer.flipX = true;
+                _armObject.transform.localPosition = new Vector3(0.1f, 0.327f, 0);
 
                 _wingObject.transform.localPosition = new Vector3(0.868f, 0, 0);
             }

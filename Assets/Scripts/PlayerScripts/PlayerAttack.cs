@@ -48,12 +48,12 @@ public class PlayerAttack : MonoBehaviour
     }
     public void OnAttack(InputAction.CallbackContext context)
     {
-        if (_isAttacking == false)
+        if (_isAttacking == false) //if is crouched add offest?
         {
             if (_vertMove.y == 1f)
             {
                 _Arm.SetActive(true); // + 65 Z rotation for up
-                _Arm.transform.rotation = Quaternion.Euler(0f, 0f, 65f);
+                _Arm.transform.rotation = Quaternion.Euler(0f, 0f, 65f); //needs to rotate based on direction facing? if facing flip? only left side broken
                 
 
                 _currentUsedAttack = _upAttackHitBox;
