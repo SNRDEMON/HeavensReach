@@ -52,7 +52,8 @@ public class EnemyVision : MonoBehaviour
             LayerMask mask = 6;
             RaycastHit2D hit = Physics2D.Raycast(rayCone[i].origin, rayCone[i].direction,ViewDistance);
             if (hit.collider == null) continue;
-            //Debug.Log(hit.collider.name);
+           //currently only returns hit of itself
+           // Debug.Log(hit.collider.name);
             if (hit.collider.gameObject.tag == "Player")
             {
                 spot = hit.collider.transform.position;
