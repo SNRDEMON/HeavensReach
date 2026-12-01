@@ -80,7 +80,7 @@ public class FSM : MonoBehaviour
         {
             if (_playerAttack._isAttacking)
             {
-
+              
                 _anim.Play("CrouchIdleNoArm");
             }
             else
