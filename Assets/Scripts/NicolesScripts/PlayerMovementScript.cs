@@ -500,11 +500,21 @@ public class PlayerMovementScript : MonoBehaviour
             {
                 _playerSpriteRenderer.flipX = false;
                 _wingSpriteRenderer.flipX = false;
-
                 _armSpriteRenderer.flipX = false;
-                _armObject.transform.localPosition = new Vector3(-0.075f, 0.327f, 0);
+                if (_isCrouched)
+                {
+                    _armObject.transform.localPosition = new Vector3(0.1f, 0.4f, 0);
 
-                _wingObject.transform.localPosition = new Vector3(-0.868f, 0, 0);
+                    _wingObject.transform.localPosition = new Vector3(-0.6f, -0.1f, 0);
+                }
+                else if (!_isCrouched)
+                {
+
+                    _armObject.transform.localPosition = new Vector3(-0.075f, 0.327f, 0);
+
+                    _wingObject.transform.localPosition = new Vector3(-0.868f, 0, 0);
+                }
+
 
             }
 
@@ -512,11 +522,22 @@ public class PlayerMovementScript : MonoBehaviour
             {
                 _playerSpriteRenderer.flipX = true;
                 _wingSpriteRenderer.flipX = true;
-
                 _armSpriteRenderer.flipX = true;
-                _armObject.transform.localPosition = new Vector3(0.1f, 0.327f, 0);
+                if (_isCrouched)
+                {
+                    _armObject.transform.localPosition = new Vector3(-0.1f, 0.4f, 0);
 
-                _wingObject.transform.localPosition = new Vector3(0.868f, 0, 0);
+                    _wingObject.transform.localPosition = new Vector3(0.868f, 0, 0);
+                }
+                else if (!_isCrouched)
+                {
+                    _armObject.transform.localPosition = new Vector3(0.075f, 0.327f, 0);
+
+                    _wingObject.transform.localPosition = new Vector3(0.868f, 0, 0);
+
+                }
+
+
             }
 
             if (_isGrounded || _jumpMovementGraceActive || _isAttachedToWall)
