@@ -1489,8 +1489,8 @@ MonoBehaviour:
   _dashAirTimeSet: 0.25
   _ledgeNudgeAmount: 0.05
   _ledgeNudgeCooldown: 0.1
-  _slideTime: 0.5
-  _slideDistance: 5
+  _slideTime: 0.7
+  _slideDistance: 7
   _crouchOffsetDistance: 0
   _isSprinting: 0
   _jumpStrafeDrag: 7
