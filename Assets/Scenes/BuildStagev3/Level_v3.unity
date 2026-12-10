@@ -158,7 +158,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: This is where the level transition would be placed. This is only the prototype
-    level to demonstrate mechanics in action
+    level to demonstrate mechanics in action. For now this is the end of the prototype
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5485,7 +5485,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 2
-      m_TileSpriteIndex: 2
+      m_TileSpriteIndex: 14
       m_TileMatrixIndex: 1
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -5685,7 +5685,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 1
-      m_TileSpriteIndex: 1
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 1
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -6526,10 +6526,10 @@ Tilemap:
   m_TileSpriteArray:
   - m_RefCount: 68
     m_Data: {fileID: 1284124486, guid: 0cf6f3db78d1dac4c8b000a8bccd8637, type: 3}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
   - m_RefCount: 1
     m_Data: {fileID: -361338682, guid: 9c978eaf44025334389f3a720aba1593, type: 3}
-  - m_RefCount: 1
-    m_Data: {fileID: 2141530536, guid: 9c978eaf44025334389f3a720aba1593, type: 3}
   - m_RefCount: 2
     m_Data: {fileID: 848994184, guid: 9c978eaf44025334389f3a720aba1593, type: 3}
   - m_RefCount: 2
@@ -6552,8 +6552,8 @@ Tilemap:
     m_Data: {fileID: -1470853201, guid: 0bc591a96e443c3438b056bf828125e6, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: -2114371459, guid: 9c978eaf44025334389f3a720aba1593, type: 3}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 2141530536, guid: 9c978eaf44025334389f3a720aba1593, type: 3}
   m_TileMatrixArray:
   - m_RefCount: 190
     m_Data:
