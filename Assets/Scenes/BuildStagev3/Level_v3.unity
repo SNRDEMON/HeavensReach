@@ -3886,7 +3886,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bd50c02fab0d9c4e8818305a6742e13, type: 3}
   m_Name: 
   m_EditorClassIdentifier: EnemyAI::EnemyVision
-  viewAngle: 10.16
+  viewAngle: 12.01
   ViewDistance: 4.46
   ViewSpan: 0.68
   ViewRayDensity: 13

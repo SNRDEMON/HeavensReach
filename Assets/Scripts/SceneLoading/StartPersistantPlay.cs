@@ -20,9 +20,9 @@ public class StartPersistantPlay : MonoBehaviour
     //}
     public void StartGameButton()
     {
-        scenesToLoad.Add(SceneManager.LoadSceneAsync(_persistantPlay));
+        scenesToLoad.Add(SceneManager.LoadSceneAsync(_level));
 
-        scenesToLoad.Add(SceneManager.LoadSceneAsync(_level, LoadSceneMode.Additive));
+        scenesToLoad.Add(SceneManager.LoadSceneAsync(_persistantPlay, LoadSceneMode.Additive));
         // StartCoroutine(ProgressLoad());
     }
 
